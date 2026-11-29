@@ -50,6 +50,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 
 ### E-mail
 * [Google for Nonprofits](https://www.google.com/nonprofits/) - Google's services for nonprofits including Gsuite(Freemium)
+* [No More Bounces](https://www.nomorebounces.com/nonprofit/) - email list verification, with 600 free credits on sign-up and 30% off for registered nonprofits and NGOs in any country (Commercial Software)
 * [Yandex.Mail for Domian](https://yandex.com/support/domain/) - Free Yandex Mail service up to 1000 inboxes(Freemium)
 
 ### Project Management
