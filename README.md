@@ -91,6 +91,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Open Data Kit](https://opendatakit.org/) -  Open Data Kit community produces free and open-source software for collecting, managing, and using data in resource-constrained environments.
 * [Ona](https://ona.io/home/) - Open source data collection platform
 * [KoBoToolbox](https://www.kobotoolbox.org/) - Open source data collection toolset
+* [Nonprofit Forms](https://github.com/impact-connect-in/nonprofit-forms-wp) - Simple, spam-free enquiry, volunteer and beneficiary forms for nonprofits, no CAPTCHA or outside trackers (GPL-2.0)
 
 #### Data Management
 * [Casebox](https://www.casebox.org/) - Open source case management and organization-wide collaboration software
