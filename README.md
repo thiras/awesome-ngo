@@ -57,6 +57,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Taiga](https://taiga.io/) - Open source project management project software
 * [OpenProject](https://www.openproject.org/) - Open soruce project management software written with Ruby
 * [Redmine](https://www.redmine.org/) - Fully-featured, free and open-source project management software written in Ruby on Rails
+* [Open Intern Portal](https://github.com/impact-connect-in/open-intern-portal) - Free internship module for NGOs and colleges: interns apply and log work, colleges review, admins issue certificates. WordPress plugin or standalone (MIT)
 
 ### Messaging
 * [Slack for Nonprofits](https://get.slack.help/hc/en-us/articles/204368833-Slack-for-Nonprofits) - 85% discount on Slack plans(Freemium & Commercial)
