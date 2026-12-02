@@ -18,6 +18,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
   - [Broadcasting & Streaming](#broadcasting--streaming)
   - [CMS (Content Management System)](#cms-content-management-system)
   - [ERP/CRM](#erpcrm)
+  - [Fundraising](#fundraising)
   - [Data](#data)
     - [Data Management](#data-management)
     - [Visualisation](#visualisation)
@@ -85,6 +86,9 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Odoo](https://www.odoo.com/) - Semi-open source ERP(Commercial Software)
 * [ERPNext](https://erpnext.com/) - Open source fully featured ERP written in Python
 * [Tendenci](https://www.tendenci.com/) - Free and open-source fully featured association management software including membership management, recurring donations, event management, website builder, human resources management and many more
+
+### Fundraising
+* [Nonprofit Donations](https://github.com/impact-connect-in/nonprofit-donations-wp) - Free WordPress plugin for Indian nonprofits: donations by UPI straight to the NGO bank account, no middleman or cut (GPL-2.0)
 
 ### Data
 * [HDX](https://data.humdata.org/) - Humanitarian Data Exchange
