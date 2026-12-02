@@ -78,6 +78,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Drupal](https://www.drupal.org/) - Open-source security-first approach CMS
 * [Joomla!](https://www.joomla.org/) - An award-winning free and open source CMS
 * [TYPO3](https://typo3.org/) - Fully featured and reliable, free, open source  enterprise CMS
+* [Nonprofit Seva](https://github.com/impact-connect-in/nonprofit-seva) - Free WordPress theme for NGO websites: donate, transparency and volunteer pages, works with no plugins (GPL-2.0)
 
 
 ### ERP/CRM
