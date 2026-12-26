@@ -38,6 +38,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Nextcloud](https://nextcloud.com/) - Awesome self-hosted full GSuite alternative with encryption and collaboration suite
 * [Syncthing](https://syncthing.net/) - Torrent-like federated cloud storage (and collaboration suite)
 * [Doodle](https://doodle.com/) - Collaborative meeting/event scheduler (Freemium & Commercial)
+* [Cotton for Nonprofits](https://www.heycotton.app/for/nonprofits) - Chrome extension that fills volunteer shifts with sign-up forms, drafts a month of posts you approve and drafts the board memo from your lists (Freemium & Commercial)
 
 ### Collaborative Decision Making
 * [Loomio](https://www.loomio.org/) - Free and open-source collaborative decision making and forum software
