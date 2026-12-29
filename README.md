@@ -38,6 +38,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Nextcloud](https://nextcloud.com/) - Awesome self-hosted full GSuite alternative with encryption and collaboration suite
 * [Syncthing](https://syncthing.net/) - Torrent-like federated cloud storage (and collaboration suite)
 * [Doodle](https://doodle.com/) - Collaborative meeting/event scheduler (Freemium & Commercial)
+* [Toolardo PDF to Excel](https://toolardo.com/excel/pdf-to-excel) - free browser-local PDF table extraction to Excel with on-device OCR and batch export; no account (Proprietary web software; free).
 
 ### Collaborative Decision Making
 * [Loomio](https://www.loomio.org/) - Free and open-source collaborative decision making and forum software
