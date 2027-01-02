@@ -85,6 +85,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/thir
 * [Odoo](https://www.odoo.com/) - Semi-open source ERP(Commercial Software)
 * [ERPNext](https://erpnext.com/) - Open source fully featured ERP written in Python
 * [Tendenci](https://www.tendenci.com/) - Free and open-source fully featured association management software including membership management, recurring donations, event management, website builder, human resources management and many more
+* [obop](https://github.com/SpaceCorps/obop) - self-hosted, open-source ERP for managing contacts, tracking supplies across locations and coordinating project tasks.
 
 ### Data
 * [HDX](https://data.humdata.org/) - Humanitarian Data Exchange
